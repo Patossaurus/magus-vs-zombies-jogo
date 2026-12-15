@@ -26,7 +26,7 @@ On sale at **[itch.io](https://patossaur.itch.io/magus-vs-zombies)**. The game i
 
 | You pay | You get |
 |---|---|
-| **$5** | the game, version 0.11.1, for Windows and Mac |
+| **$5** | the game, version 0.12.0, for Windows and Mac |
 | **$7.90** | the game and the art pack: wizards, zombies, bosses, 58 scenery pieces, interface, 77 icons and 41 low poly 3D models (no audio) |
 | **$29.90** | everything, with the full Unity 6 project: source code, tests, build scripts, the Blender modelling script and the art tools (no audio) |
 
