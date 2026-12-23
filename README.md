@@ -1,4 +1,4 @@
-<p align="center"><img src="fotos/banner.png" alt="Magus vs Zombies" width="960"></p>
+<p align="center"><img src="fotos/team-building.jpg" alt="Magus vs Zombies. Satirical group photo: eight bored wizards pose with a crowd of zombies under a banner that says 1st annual team building. A tombstone reads days without a bite: 0, and a late zombie runs in shouting wait for me." width="960"></p>
 
 # Magus vs Zombies
 
