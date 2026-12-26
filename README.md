@@ -85,6 +85,6 @@ macOS 12 or newer, Apple silicon or Intel. Windows 10 or 11, 64-bit. Keyboard an
 
 ## Credits
 
-Game, code, effects and 3D models by Patossaurus. Character, zombie and scenery art generated with AI and finished by hand. Music by alkakrab and FarBeyond Studio ("Heart of Sin", CC BY 4.0). Sound effects by Shapeforms Audio, Leohpaz and Catastic. Fonts: Creepster and Patrick Hand (SIL Open Font License 1.1).
+Game, code, effects and 3D models by Patossaurus. Music by alkakrab and FarBeyond Studio ("Heart of Sin", CC BY 4.0). Sound effects by Shapeforms Audio, Leohpaz and Catastic. Fonts: Creepster and Patrick Hand (SIL Open Font License 1.1).
 
 © All rights reserved. Redistributing or modifying the game files is not allowed. The art pack and the project package have their own license, included inside each one.
